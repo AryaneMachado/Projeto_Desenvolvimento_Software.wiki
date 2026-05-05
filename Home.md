@@ -14,4 +14,4 @@ Digitalizar e agilizar o processo de aluguel de carros, permitindo o controle de
 ---
 ### 📂 Navegação da Wiki
 [Página de Metodologia](Metodologia-e-Papeis)
-[Documentação Técnica] [[Documentacao-Tecnica]]
+[Documentação Técnica](Documentacao-Técnica)
