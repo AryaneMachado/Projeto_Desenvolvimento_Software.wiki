@@ -10,8 +10,3 @@ Bem-vindos à documentação do nosso projeto. Este sistema foi desenvolvido par
 
 ## 🎯 Objetivo
 Digitalizar e agilizar o processo de aluguel de carros, permitindo o controle de clientes, frota e contratos de locação.
-
----
-### 📂 Navegação da Wiki
-[Página de Metodologia](Metodologia-e-Papeis)
-[Documentação Técnica](Documentacao-Técnica)
